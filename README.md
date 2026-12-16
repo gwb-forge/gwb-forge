@@ -1,16 +1,43 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**gwb-forge/gwb-forge** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![G.W.B — gwb-forge](banner.webp)
 
-Here are some ideas to get you started:
+![Languages](https://img.shields.io/badge/%F0%9F%97%A3%EF%B8%8F_Arabic_%C2%B7_English-334155?style=for-the-badge)
+![Open Source](https://img.shields.io/badge/Open_Source_Contributor-0f766e?style=for-the-badge&logo=github&logoColor=white)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Builder of desktop apps, Godot games, and websites — and I fix the hardware it runs on.**
+
+</div>
+
+## 🛠 My toolbox
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Godot](https://img.shields.io/badge/Godot_/_GDScript-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-2B2E3A?style=for-the-badge&logo=electron&logoColor=9FEAF9)
+![Git & GitHub](https://img.shields.io/badge/Git_%26_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![PC/Server Repair](https://img.shields.io/badge/PC%2FServer_Repair_%26_Maintenance-b45309?style=for-the-badge)
+![Electronics Repair](https://img.shields.io/badge/Hardware_%26_Electronics_Repair-7c2d12?style=for-the-badge)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Networking](https://img.shields.io/badge/Networking-1e40af?style=for-the-badge)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+## 🚀 Featured project
+
+| [![Mersad](https://opengraph.githubassets.com/1/amkkoussay/Mersad)](https://github.com/amkkoussay/Mersad) |
+| --- |
+| 🧠 **Mersad — contributor**<br>A shared, living memory hub for AI agents: bi-temporal facts, first-class decisions, owner-resolved conflicts, and a live graph view. My merged contributions include HTTP bearer-token auth, owner-only purge, agent discovery + namespace filtering, and JSON decision export.<br>[**View on GitHub**](https://github.com/amkkoussay/Mersad) · `Python` `MCP` `AI agents` |
+
+## 💼 What I can build for you
+
+- 🌐 **Websites** for small businesses — catalogue, portfolio, company and restaurant sites
+- 🖥️ **Desktop apps** with Electron — timers, tools, utilities
+- 🎮 **Godot games & prototypes** — 2D gameplay, menus, Android export
+- 🔧 **PC/server repair & maintenance** — diagnostics, upgrades, troubleshooting
+- 📺 **Electronics repair** — TVs and boards
+
+---
+
+💬 Open to collaboration and freelance work — reach me by opening an issue on any of my repositories.
